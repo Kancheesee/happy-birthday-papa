@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Papa ❤️</title>
+<style>
+body {
+  margin:0;
+  padding:0;
+  text-align:center;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  font-family: Arial, sans-serif;
+  color:white;
+}
+
+.container {
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 50px;
+  animation: glow 2s infinite alternate;
+}
+
+p {
+  font-size: 22px;
+  width: 70%;
+  margin: auto;
+}
+
+img {
+  margin-top:20px;
+  width:250px;
+  border-radius:20px;
+  box-shadow:0px 0px 20px white;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px white; }
+  to { text-shadow: 0 0 30px yellow; }
+}
+
+button {
+  margin-top:20px;
+  padding:10px 20px;
+  font-size:18px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>🎉 Happy Birthday Papa 🎉</h1>
+
+<p>
+You are my strength, my guide, and my biggest inspiration.  
+Thank you for everything you do for us.  
+I am so lucky to have you as my father ❤️  
+Wishing you happiness, health, and long life!
+</p>
+
+<img src="main.JPG" alt="Papa's Photo">
+
+<br>
+<button onclick="playMusic()">Click for Surprise 🎵</button>
+
+<audio id="music">
+  <source src="https://www2.cs.uic.edu/~i101/SoundFiles/HappyBirthday.mid">
+</audio>
+
+</div>
+
+<script>
+function playMusic() {
+  document.getElementById("music").play();
+  alert("Happy Birthday Papa! ❤️");
+}
+</script>
+
+</body>
+</html>
